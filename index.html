@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyameme — 猫ミームメーカー / Cat Meme Maker</title>
+<style>
+  :root { --pink:#FF3D7F; --violet:#6C4DFF; --lime:#C8FF4D; --ink:#160C2E; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Kaku Gothic ProN", sans-serif;
+         margin: 0; color:#1c1230; background:#fff6f1; }
+  .hero { background: linear-gradient(135deg, var(--violet), var(--pink)); color:#fff; padding: 64px 20px; text-align:center; }
+  .hero .paw { font-size: 56px; }
+  .hero h1 { font-size: 40px; margin: 8px 0 6px; letter-spacing:.02em; }
+  .hero p { font-size: 18px; opacity:.95; margin: 0 auto; max-width: 540px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+  .cards { display:grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 8px; }
+  .card { background:#fff; border-radius: 18px; padding: 20px; box-shadow: 0 6px 24px rgba(108,77,255,.08); }
+  .card h3 { margin: 6px 0; color: var(--violet); }
+  .links { text-align:center; margin-top: 36px; }
+  .links a { display:inline-block; margin: 6px; padding: 12px 22px; border-radius: 14px;
+             background: var(--pink); color:#fff; text-decoration:none; font-weight:700; }
+  .links a.alt { background:#fff; color: var(--pink); border:2px solid var(--pink); }
+  footer { text-align:center; color:#999; font-size: 13px; padding: 30px; }
+  @media (max-width:560px){ .cards{ grid-template-columns:1fr; } .hero h1{ font-size:32px; } }
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="paw">🐾</div>
+  <h1>Nyameme</h1>
+  <p>うちの子を、猫ミームに。型を選んで写真を入れるだけ、最短60秒。<br>
+     Turn your cat into a meme. Pick a format, drop a photo, done in 60s.</p>
+</div>
+<div class="wrap">
+  <div class="cards">
+    <div class="card"><h3>ワンタップ / One‑tap</h3><p>定番フォーマットをワンタップで適用。タイムライン編集は不要。<br><small>Apply classic formats with one tap—no timeline.</small></p></div>
+    <div class="card"><h3>うちの子が主役 / Your cat</h3><p>愛猫の写真をミームの主役に。<br><small>Make your own cat the star.</small></p></div>
+    <div class="card"><h3>権利クリア / Cleared music</h3><p>同梱BGMはすべてオリジナル。投稿OK。<br><small>All music is original and OK to post.</small></p></div>
+    <div class="card"><h3>そのままSNS / Share</h3><p>9:16の縦型で書き出してそのまま共有。<br><small>Export 9:16 and share anywhere.</small></p></div>
+  </div>
+  <div class="links">
+    <a href="privacy-policy.html">プライバシーポリシー / Privacy</a>
+    <a class="alt" href="support.html">サポート / Support</a>
+  </div>
+</div>
+<footer>© 2026 Nyameme · contact: hppsm0516@gmail.com</footer>
+</body>
+</html>
